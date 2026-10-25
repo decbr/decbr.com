@@ -22,6 +22,8 @@ const categories: Record<string, string> = {
   'Fundamentals of Predictive Project Management': 'Project Management',
   'Customer Engagement Fundamentals': 'Business',
   'Enterprise Design Thinking Practitioner': 'Business',
+  'Lifelong Professional Skills': 'Business',
+  'Introduction to Modern AI': 'AI',
 }
 
 const issuerOrder = ['IBM', 'PMI', 'MongoDB', 'Cisco', 'DofE']
