@@ -1,6 +1,6 @@
 [
   {
-    "name": "F**king Good Markdown Parser",
+    "name": "Finally, a Good Markdown parser",
     "text": "A custom markdown parser written in TypeScript. Available on npm under decbr/fgmd. Used by myself and others.",
     "link": "https://fgmd.dev"
   },
