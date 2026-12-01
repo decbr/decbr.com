@@ -18,6 +18,7 @@ const categories: Record<string, string> = {
   'MongoDB Basics for Students': 'Data',
   'Search with MongoDB': 'Data',
   'Python Essentials 2': 'Programming',
+  'JavaScript Essentials 1': 'Programming',
   'Fundamentals of Agile Project Management': 'Project Management',
   'Fundamentals of Predictive Project Management': 'Project Management',
   'Customer Engagement Fundamentals': 'Business',
